@@ -1,0 +1,119 @@
+Atomic Number,Symbol,Name,Group on Periodic Table,Period,Atomic Weight (g/mol),Most Common Isotope,Number of Neutrons in Most Common Isotope,Melting Point (K),Boiling Point (K),State at Room Temperature,Density (g/cm³),Atomic Radius (pm),Electron Configuration,Number of Valence Electrons,Electronegativity (Pauling),Abundance in Crust (mg/kg),Abundance in Sea (mg/L),Discovery Year,Reactivity,CPK,"ioninsation energy, eV","Electron Affinity, eV",bonding type,metal
+1,H,Hydrogen,1,1,1.008,1,0,13.99,20.271,Gas,8.20E-05,25,1s,1,2.2,1400,108000,1766,Highly Reactive,#FFFFFF,1312,-73,diatomic,nonmetal
+2,He,Helium,18,1,4.002602,4,2,,4.222,Gas,0.000164,120,1s2,2,,0.008,7.00E-06,1895,Inert,#D9FFFF,2372,0,atomic,noble gas
+3,Li,Lithium,1,2,6.94,7,4,453.65,1615.15,Solid,0.534,145,[He] 2s,1,0.98,20,0.18,1817,Highly Reactive,#CC80FF,520,-60,metallic,alkali metal
+4,Be,Beryllium,2,2,9.0121831,9,5,1560.15,2741.15,Solid,1.85,105,[He] 2s2,2,1.57,2.8,5.60E-06,1798,Reactive,#C2FF00,900,0,metallic,alkaline earth metal
+5,B,Boron,13,2,10.81,11,6,2350.15,4273.15,Solid,2.34,85,[He] 2s2 2p,3,2.04,10,4.44,1808,Moderate Reactivity,#FFB5B5,801,-27,covalent network,metalloid
+6,C,Carbon,14,2,12.011,12,6,3800,4300,Unknown,2.2,70,[He] 2s2 2p2,4,2.55,200,28,,Moderate Reactivity,#909090,1087,-154,covalent network,nonmetal
+7,N,Nitrogen,15,2,14.007,14,7,63.15,77.355,Gas,0.001145,65,[He] 2s2 2p3,5,3.04,19,0.5,1772,Moderate Reactivity,#3050F8,1402,-7,diatomic,nonmetal
+8,O,Oxygen,16,2,15.999,16,8,54.36,90.188,Gas,0.001308,60,[He] 2s2 2p4,6,3.44,461000,857000,1774,Moderate Reactivity,#FF0D0D,1314,-141,diatomic,nonmetal
+9,F,Fluorine,17,2,18.99840316,19,10,53.48,85.04,Gas,0.001553,50,[He] 2s2 2p5,7,3.98,585,1.3,1886,Highly Reactive,#90E050,1681,-328,atomic,halogen
+10,Ne,Neon,18,2,20.1797,20,10,24.56,27.104,Gas,0.000825,160,[He] 2s2 2p6,8,,0.005,0.00012,1898,Inert,#B3E3F5,2081,0,atomic,noble gas
+11,Na,Sodium,1,3,22.98976928,23,12,370.944,1156.09,Solid,0.97,180,[Ne] 3s,1,0.93,23600,10800,1807,Highly Reactive,#AB5CF2,496,-53,metallic,alkali metal
+12,Mg,Magnesium,2,3,24.305,24,12,923.15,1363.15,Solid,1.74,150,[Ne] 3s2,2,1.31,23300,1290,1808,Reactive,#8AFF00,738,0,metallic,alkaline earth metal
+13,Al,Aluminum,13,3,26.9815385,27,14,933.473,2792.15,Solid,2.7,125,[Ne] 3s2 3p,3,1.61,82300,0.002,1825,Moderate Reactivity,#BFA6A6,578,-43,metallic,metal
+14,Si,Silicon,14,3,28.085,28,14,1687.15,3538.15,Solid,2.3296,110,[Ne] 3s2 3p2,4,1.9,282000,2.2,1824,Moderate Reactivity,#F0C8A0,787,-134,metallic,metalloid
+15,P,Phosphorus,15,3,30.973762,31,16,317.3,553.65,Unknown,1.823,100,[Ne] 3s2 3p3,5,2.19,1050,0.06,1669,Moderate Reactivity,#FF8000,1012,-72,covalent network,nonmetal
+16,S,Sulfur,16,3,32.06,32,16,368.35,17.76,Unknown,2.07,100,[Ne] 3s2 3p4,6,2.58,350,905,,Moderate Reactivity,#FFFF30,1000,-200,covalent network,nonmetal
+17,Cl,Chlorine,17,3,35.45,35,18,171.65,239.11,Gas,0.002898,100,[Ne] 3s2 3p5,7,3.16,145,19400,1774,Highly Reactive,#1FF01F,1251,-349,covalent network,halogen
+18,Ar,Argon,18,3,39.948,40,22,83.81,87.302,Gas,0.001633,71,[Ne] 3s2 3p6,8,,3.5,0.45,1894,Inert,#80D1E3,1521,0,atomic,noble gas
+19,K,Potassium,1,4,39.0983,39,20,336.65,1032.15,Solid,0.89,220,[Ar] 4s,1,0.82,20900,399,1807,Highly Reactive,#8F40D4,419,-48,metallic,alkali metal
+20,Ca,Calcium,2,4,40.078,40,20,1115.15,1757.15,Solid,1.54,180,[Ar] 4s2,2,1,41500,412,1808,Reactive,#3DFF00,590,-2,metallic,alkaline earth metal
+21,Sc,Scandium,3,4,44.955908,45,24,1814.15,3109.15,Solid,2.99,160,[Ar] 3d 4s2,3,1.36,22,6.00E-07,1879,Moderate Reactivity,#E6E6E6,633,-18,metallic,transition metal
+22,Ti,Titanium,4,4,47.867,48,26,1943.15,3560.15,Solid,4.506,140,[Ar] 3d2 4s2,4,1.54,5650,0.001,1791,Moderate Reactivity,#BFC2C7,659,-8,metallic,transition metal
+23,V,Vanadium,5,4,50.9415,51,28,2183.15,3680.15,Solid,6,135,[Ar] 3d3 4s2,5,1.63,120,0.0025,1830,Moderate Reactivity,#A6A6AB,651,-51,metallic,transition metal
+24,Cr,Chromium,6,4,51.9961,52,28,2180.15,2944.15,Solid,7.15,140,[Ar] 3d5 4s,6,1.66,102,0.0003,1797,Moderate Reactivity,#8A99C7,653,-64,metallic,transition metal
+25,Mn,Manganese,7,4,54.938044,55,30,1519.15,2334.15,Solid,7.3,140,[Ar] 3d5 4s2,7,1.55,950,0.0002,1774,Moderate Reactivity,#9C7AC7,717,0,metallic,transition metal
+26,Fe,Iron,8,4,55.845,56,30,1811.15,3134.15,Solid,7.87,140,[Ar] 3d6 4s2,8,1.83,56300,0.002,,Moderate Reactivity,#E06633,763,-16,metallic,transition metal
+27,Co,Cobalt,9,4,58.933194,59,32,1768.15,3200.15,Solid,8.86,135,[Ar] 3d7 4s2,9,1.88,25,2.00E-05,1739,Moderate Reactivity,#F090A0,760,-64,metallic,transition metal
+28,Ni,Nickel,10,4,58.6934,58,30,1728.15,3186.15,Solid,8.9,135,[Ar] 3d8 4s2,10,1.91,84,0.00056,1751,Moderate Reactivity,#50D050,737,-112,metallic,transition metal
+29,Cu,Copper,11,4,63.546,63,34,1357.77,2833.15,Solid,8.96,135,[Ar] 3d10 4s,11,1.9,60,0.00025,,Moderate Reactivity,#C88033,746,-118,metallic,transition metal
+30,Zn,Zinc,12,4,65.38,64,34,692.677,1180.15,Solid,7.134,135,[Ar] 3d10 4s2,12,1.65,70,0.0049,,Moderate Reactivity,#7D80B0,906,0,metallic,transition metal
+31,Ga,Gallium,13,4,69.723,69,38,302.9146,2502.15,Solid,5.91,130,[Ar] 3d10 4s2 4p,3,1.81,19,3.00E-05,1875,Moderate Reactivity,#C28F8F,579,-29,metallic,metal
+32,Ge,Germanium,14,4,72.63,74,42,1211.4,3106.15,Solid,5.3234,125,[Ar] 3d10 4s2 4p2,4,2.01,1.5,5.00E-05,1886,Moderate Reactivity,#668F8F,762,-119,metallic,metalloid
+33,As,Arsenic,15,4,74.921595,75,42,1090.15,889.15,Solid,5.75,115,[Ar] 3d10 4s2 4p3,5,2.18,1.8,0.0037,,Moderate Reactivity,#BD80E3,947,-78,metallic,metalloid
+34,Se,Selenium,16,4,78.971,80,46,453.15,958.15,Unknown,4.809,115,[Ar] 3d10 4s2 4p4,6,2.55,0.05,0.0002,1818,Moderate Reactivity,#FFA100,941,-195,metallic,nonmetal
+35,Br,Bromine,17,4,79.904,79,44,265.95,331.95,Liquid,3.1028,115,[Ar] 3d10 4s2 4p5,7,2.96,2.4,67.3,1826,Highly Reactive,#A62929,1140,-325,covalent network,halogen
+36,Kr,Krypton,18,4,83.798,84,48,115.78,119.735,Gas,0.003425,,[Ar] 3d10 4s2 4p6,8,,0.0001,0.00021,1898,Inert,#5CB8D1,1351,0,atomic,noble gas
+37,Rb,Rubidium,1,5,85.4678,85,48,312.45,961.15,Solid,1.53,235,[Kr] 5s,1,0.82,90,0.12,1861,Highly Reactive,#702EB0,403,-47,metallic,alkali metal
+38,Sr,Strontium,2,5,87.62,88,50,1050.15,1650.15,Solid,2.64,200,[Kr] 5s2,2,0.95,370,7.9,1790,Reactive,#00FF00,550,-5,metallic,alkaline earth metal
+39,Y,Yttrium,3,5,88.90584,89,50,1795.15,3618.15,Solid,4.47,180,[Kr] 4d 5s2,3,1.22,33,1.30E-05,1789,Moderate Reactivity,#94FFFF,600,-30,metallic,transition metal
+40,Zr,Zirconium,4,5,91.224,90,50,2127.15,4679.15,Solid,6.52,155,[Kr] 4d2 5s2,4,1.33,165,3.00E-05,1789,Moderate Reactivity,#94E0E0,640,-41,metallic,transition metal
+41,Nb,Niobium,5,5,92.90637,93,52,2750.15,5014.15,Solid,8.57,145,[Kr] 4d4 5s,5,1.6,20,1.00E-05,1801,Moderate Reactivity,#73C2C9,652,-86,metallic,transition metal
+42,Mo,Molybdenum,6,5,95.95,98,56,2895.15,4912.15,Solid,10.2,145,[Kr] 4d5 5s,6,2.16,1.2,0.01,1778,Moderate Reactivity,#54B5B5,684,-72,metallic,transition metal
+43,Tc,Technetium,7,5,97.90721,,,2430.15,4535.15,Solid,11,135,[Kr] 4d5 5s2,7,2.1,,,1937,Moderate Reactivity,#3B9E9E,702,-53,metallic,transition metal
+44,Ru,Ruthenium,8,5,101.07,102,58,2606.15,4420.15,Solid,12.1,130,[Kr] 4d7 5s,8,2.2,0.001,7.00E-07,1844,Moderate Reactivity,#248F8F,710,-101,metallic,transition metal
+45,Rh,Rhodium,9,5,102.9055,103,58,2236.15,3968.15,Solid,12.4,135,[Kr] 4d8 5s,9,2.28,0.001,,1803,Moderate Reactivity,#0A7D8C,720,-110,metallic,transition metal
+46,Pd,Palladium,10,5,106.42,106,60,1827.95,3236.15,Solid,12,140,[Kr] 4d10,10,2.2,0.015,,1803,Moderate Reactivity,#006985,804,-54,metallic,transition metal
+47,Ag,Silver,11,5,107.8682,107,60,1234.93,2435.15,Solid,10.5,160,[Kr] 4d10 5s,11,1.93,0.075,4.00E-05,,Moderate Reactivity,#C0C0C0,731,-126,metallic,transition metal
+48,Cd,Cadmium,12,5,112.414,114,66,594.219,1040.15,Solid,8.69,155,[Kr] 4d10 5s2,12,1.69,0.15,0.00011,1817,Moderate Reactivity,#FFD98F,868,0,metallic,transition metal
+49,In,Indium,13,5,114.818,115,66,429.7485,2300.15,Solid,7.31,155,[Kr] 4d10 5s2 5p,3,1.78,0.25,0.02,1863,Moderate Reactivity,#A67573,558,-29,metallic,metal
+50,Sn,Tin,14,5,118.71,120,70,286.35,2859.15,Unknown,7.287,145,[Kr] 4d10 5s2 5p2,4,1.96,2.3,4.00E-06,,Moderate Reactivity,#668080,709,-107,metallic,metal
+51,Sb,Antimony,15,5,121.76,121,70,903.778,1860.15,Solid,6.68,145,[Kr] 4d10 5s2 5p3,5,2.05,0.2,0.00024,,Moderate Reactivity,#9E63B5,834,-103,metallic,metalloid
+52,Te,Tellurium,16,5,127.6,130,78,722.66,1261.15,Solid,6.232,140,[Kr] 4d10 5s2 5p4,6,2.1,0.001,,1782,Moderate Reactivity,#D47A00,869,-190,metallic,metalloid
+53,I,Iodine,17,5,126.90447,127,74,386.85,457.55,Solid,4.933,140,[Kr] 4d10 5s2 5p5,7,2.66,0.45,0.06,1811,Highly Reactive,#940094,1008,-295,covalent network,halogen
+54,Xe,Xenon,18,5,131.293,132,78,161.4,165.051,Gas,0.005366,,[Kr] 4d10 5s2 5p6,8,2.6,3.00E-05,5.00E-05,1898,Inert,#429EB0,1170,0,atomic,noble gas
+55,Cs,Cesium,1,6,132.905452,133,78,301.65,944.15,Solid,1.873,260,[Xe] 6s,1,0.79,3,0.0003,1860,Highly Reactive,#57178F,376,-46,metallic,alkali metal
+56,Ba,Barium,2,6,137.327,138,82,1000.15,2118.15,Solid,3.62,215,[Xe] 6s2,2,0.89,425,0.013,1808,Reactive,#00C900,503,-14,metallic,alkaline earth metal
+57,La,Lanthanum,3,6,138.90547,139,82,1193.15,3737.15,Solid,6.15,195,[Xe] 5d 6s2,3,1.1,39,3.40E-06,1839,Moderate Reactivity,#70D4FF,538,-48,metallic,lanthanoid
+58,Ce,Cerium,,6,140.116,140,82,1072.15,3716.15,Solid,6.77,185,[Xe] 4f 5d 6s2,4,1.12,66.5,1.20E-06,1803,Moderate Reactivity,#FFFFC7,534,-50,metallic,lanthanoid
+59,Pr,Praseodymium,,6,140.90766,141,82,1204.15,3793.15,Solid,6.773,185,[Xe] 4f3 6s2,5,1.13,9.2,6.40E-07,1885,Moderate Reactivity,#D9FFC7,527,-50,metallic,lanthanoid
+60,Nd,Neodymium,,6,144.242,142,82,1289.15,3347.15,Solid,7.01,185,[Xe] 4f4 6s2,6,1.14,41.5,2.80E-06,1925,Moderate Reactivity,#C7FFC7,533,-50,metallic,lanthanoid
+61,Pm,Promethium,,6,144.91276,,,1315.15,,Solid,7.26,185,[Xe] 4f5 6s2,7,,,,1945,Moderate Reactivity,#A3FFC7,540,-50,metallic,lanthanoid
+62,Sm,Samarium,,6,150.36,152,90,1345.15,2067.15,Solid,7.52,185,[Xe] 4f6 6s2,8,1.17,7.05,4.50E-07,1879,Moderate Reactivity,#8FFFC7,545,-50,metallic,lanthanoid
+63,Eu,Europium,,6,151.964,153,90,1095.15,1802.15,Solid,5.24,185,[Xe] 4f7 6s2,9,,2,1.30E-07,1901,Moderate Reactivity,#61FFC7,547,-50,metallic,lanthanoid
+64,Gd,Gadolinium,,6,157.25,158,94,1586.15,3546.15,Solid,7.9,180,[Xe] 4f7 5d 6s2,10,1.2,6.2,7.00E-07,1880,Moderate Reactivity,#45FFC7,593,-50,metallic,lanthanoid
+65,Tb,Terbium,,6,158.92535,159,94,1632.15,3503.15,Solid,8.23,175,[Xe] 4f9 6s2,11,,1.2,1.40E-07,1843,Moderate Reactivity,#30FFC7,566,-50,metallic,lanthanoid
+66,Dy,Dysprosium,,6,162.5,164,98,1685.15,2840.15,Solid,8.55,175,[Xe] 4f10 6s2,12,1.22,5.2,9.10E-07,1886,Moderate Reactivity,#1FFFC7,573,-50,metallic,lanthanoid
+67,Ho,Holmium,,6,164.93033,165,98,1745.15,2973.15,Solid,8.8,175,[Xe] 4f11 6s2,13,1.23,1.3,2.20E-07,1878,Moderate Reactivity,#00FF9C,581,-50,metallic,lanthanoid
+68,Er,Erbium,,6,167.259,166,98,1802.15,3141.15,Solid,9.07,175,[Xe] 4f12 6s2,14,1.24,3.5,8.70E-07,1843,Moderate Reactivity,#00E675,589,-50,metallic,lanthanoid
+69,Tm,Thulium,,6,168.93422,169,100,1818.15,2223.15,Solid,9.321,175,[Xe] 4f13 6s2,15,1.25,0.52,1.70E-07,1879,Moderate Reactivity,#00D452,597,-50,metallic,lanthanoid
+70,Yb,Ytterbium,,6,173.045,174,104,1097.15,1469.15,Solid,6.9,175,[Xe] 4f14 6s2,16,,3.2,8.20E-07,1878,Moderate Reactivity,#00BF38,603,-50,metallic,lanthanoid
+71,Lu,Lutetium,,6,174.9668,175,104,1936.15,3675.15,Solid,9.84,175,[Xe] 4f14 5d 6s2,17,1,0.8,1.50E-07,1907,Moderate Reactivity,#00AB24,524,-50,metallic,transition metal
+72,Hf,Hafnium,4,6,178.49,180,108,2506.15,4873.15,Solid,13.3,155,[Xe] 4f14 5d2 6s2,4,1.3,3,7.00E-06,1923,Moderate Reactivity,#4DC2FF,659,0,metallic,transition metal
+73,Ta,Tantalum,5,6,180.94788,181,108,3290.15,5728.15,Solid,16.4,145,[Xe] 4f14 5d3 6s2,5,1.5,2,2.00E-06,1802,Moderate Reactivity,#4DA6FF,761,-31,metallic,transition metal
+74,W,Tungsten,6,6,183.84,184,110,3687.15,5828.15,Solid,19.3,135,[Xe] 4f14 5d4 6s2,6,1.7,1.25,0.0001,1783,Moderate Reactivity,#2194D6,770,-79,metallic,transition metal
+75,Re,Rhenium,7,6,186.207,187,112,3458.15,5863.15,Solid,20.8,135,[Xe] 4f14 5d5 6s2,7,1.9,0.0007,4.00E-06,1925,Moderate Reactivity,#267DAB,760,-15,metallic,transition metal
+76,Os,Osmium,8,6,190.23,192,116,3306.15,5281.15,Solid,22.5872,130,[Xe] 4f14 5d6 6s2,8,2.2,0.0015,,1804,Moderate Reactivity,#266696,840,-106,metallic,transition metal
+77,Ir,Iridium,9,6,192.217,193,116,2719.15,4701.15,Solid,22.5622,135,[Xe] 4f14 5d7 6s2,9,2.2,0.001,,1804,Moderate Reactivity,#175487,880,-151,metallic,transition metal
+78,Pt,Platinum,10,6,195.084,195,117,2041.35,4098.15,Solid,21.5,135,[Xe] 4f14 5d9 6s,10,2.2,0.005,,1735,Moderate Reactivity,#D0D0E0,870,-205,metallic,transition metal
+79,Au,Gold,11,6,196.966569,197,118,1337.33,3109.15,Solid,19.3,135,[Xe] 4f14 5d10 6s,11,2.4,0.004,4.00E-06,,Moderate Reactivity,#FFD123,890,-223,metallic,transition metal
+80,Hg,Mercury,12,6,200.592,202,122,234.321,629.769,Liquid,13.5336,150,[Xe] 4f14 5d10 6s2,12,1.9,0.085,3.00E-05,,Moderate Reactivity,#B8B8D0,1007,0,metallic,transition metal
+81,Tl,Thallium,13,6,204.38,205,124,577.15,1746.15,Solid,11.8,190,[Xe] 4f14 5d10 6s2 6p,3,1.8,0.85,1.90E-05,1861,Moderate Reactivity,#A6544D,589,-19,metallic,metal
+82,Pb,Lead,14,6,207.2,208,126,600.612,2022.15,Solid,11.3,180,[Xe] 4f14 5d10 6s2 6p2,4,1.8,14,3.00E-05,,Moderate Reactivity,#575961,716,-35,metallic,metal
+83,Bi,Bismuth,15,6,208.9804,209,126,544.552,1837.15,Solid,9.79,160,[Xe] 4f14 5d10 6s2 6p3,5,1.9,0.0085,2.00E-05,,Moderate Reactivity,#9E4FB5,703,-91,metallic,metal
+84,Po,Polonium,16,6,209,,,527.15,1235.15,Solid,9.2,190,[Xe] 4f14 5d10 6s2 6p4,6,2,2.00E-10,1.50E-14,1898,Moderate Reactivity,#AB5C00,812,-183,metallic,metalloid
+85,At,Astatine,17,6,210,,,575.15,,Solid,7,,[Xe] 4f14 5d10 6s2 6p5,7,2.2,,,1940,Highly Reactive,#754F45,920,-270,covalent network,halogen
+86,Rn,Radon,18,6,222,,,202.15,211.45,Gas,0.009074,,[Xe] 4f14 5d10 6s2 6p6,8,,4.00E-13,6.00E-16,1898,Inert,#428296,1037,,atomic,noble gas
+87,Fr,Francium,1,7,223,,,294.15,,Liquid,1.87,,[Rn] 7s,1,0.7,,,1939,Highly Reactive,#420066,380,,metallic,alkali metal
+88,Ra,Radium,2,7,226,,,969.15,,Solid,5,215,[Rn] 7s2,2,0.9,9.00E-07,8.90E-11,1898,Reactive,#007D00,509,,metallic,alkaline earth metal
+89,Ac,Actinium,3,7,227,,,1323.15,3473.15,Solid,10,195,[Rn] 6d 7s2,3,1.1,5.50E-10,,1899,Moderate Reactivity,#70ABFA,499,,metallic,actinoid
+90,Th,Thorium,,7,232.0377,232,142,2023.15,5058.15,Solid,11.7,180,[Rn] 6d2 7s2,4,1.3,9.6,1.00E-06,1828,Moderate Reactivity,#00BAFF,587,,metallic,actinoid
+91,Pa,Protactinium,,7,231.03588,231,140,1845.15,,Solid,15.4,180,[Rn] 5f2 6d 7s2,5,1.5,1.40E-06,5.00E-11,1917,Moderate Reactivity,#00A1FF,568,,metallic,actinoid
+92,U,Uranium,,7,238.02891,238,146,1408.15,4404.15,Solid,19.1,175,[Rn] 5f3 6d 7s2,6,1.7,2.7,0.0032,1789,Moderate Reactivity,#008FFF,598,,metallic,actinoid
+93,Np,Neptunium,,7,237,,,917.15,,Solid,20.2,175,[Rn] 5f4 6d 7s2,7,1.3,,,1940,Moderate Reactivity,#0080FF,605,,metallic,actinoid
+94,Pu,Plutonium,,7,244,,,913.15,3501.15,Solid,19.7,175,[Rn] 5f6 7s2,8,1.3,,,1940,Moderate Reactivity,#006BFF,585,,metallic,actinoid
+95,Am,Americium,,7,243,,,1449.15,,Solid,12,175,[Rn] 5f7 7s2,9,,,,1945,Moderate Reactivity,#545CF2,578,,metallic,actinoid
+96,Cm,Curium,,7,247,,,1618.15,,Solid,13.51,,[Rn] 5f7 6d 7s2,10,,,,1944,Moderate Reactivity,#785CE3,581,,metallic,actinoid
+97,Bk,Berkelium,,7,247,,,1259.15,,Solid,14.78,,[Rn] 5f9 7s2,11,,,,1949,Moderate Reactivity,#8A4FE3,601,,metallic,actinoid
+98,Cf,Californium,,7,251,,,1173.15,,Solid,15.1,,[Rn] 5f10 7s2,12,,,,1950,Moderate Reactivity,#A136D4,608,,metallic,actinoid
+99,Es,Einsteinium,,7,252,,,1133.15,,Solid,8.84,,[Rn] 5f11 7s2,13,,,,1952,Moderate Reactivity,#B31FD4,619,,,actinoid
+100,Fm,Fermium,,7,257,,,1800.15,,Solid,9.7,,[Rn] 5f12 7s2,14,,,,1953,Moderate Reactivity,#B31FBA,627,,,actinoid
+101,Md,Mendelevium,,7,258,,,1100.15,,Solid,10.3,,[Rn] 5f13 7s2,15,,,,1955,Moderate Reactivity,#B30DA6,635,,,actinoid
+102,No,Nobelium,,7,259,,,1100.15,,Solid,9.9,,[Rn] 5f14 7s2,16,,,,1957,Moderate Reactivity,#BD0D87,642,,,actinoid
+103,Lr,Lawrencium,,7,262,,,1900.15,,Solid,15.6,,[Rn] 5f14 6d 7s2,17,,,,1961,Moderate Reactivity,#C70066,,,,transition metal
+104,Rf,Rutherfordium,4,7,267,,,,,Unknown,23.3,,[Rn] 5f14 6d2 7s2,4,,,,1969,Moderate Reactivity,#CC0059,,,,transition metal
+105,Db,Dubnium,5,7,268,,,,,Unknown,29.3,,[Rn] 5f14 6d3 7s2,5,,,,1970,Moderate Reactivity,#D1004F,,,,transition metal
+106,Sg,Seaborgium,6,7,271,,,,,Unknown,35,,[Rn] 5f14 6d4 7s2,6,,,,1974,Moderate Reactivity,#D90045,,,,transition metal
+107,Bh,Bohrium,7,7,274,,,,,Unknown,37.1,,[Rn] 5f14 6d5 7s2,7,,,,1976,Moderate Reactivity,#E00038,,,,transition metal
+108,Hs,Hassium,8,7,269,,,,,Unknown,40.7,,[Rn] 5f14 6d6 7s2,8,,,,1984,Moderate Reactivity,#E6002E,,,,transition metal
+109,Mt,Meitnerium,9,7,276,,,,,Unknown,37.4,,[Rn] 5f14 6d7 7s2,9,,,,1982,Moderate Reactivity,#EB0026,,,,transition metal
+110,Ds,Darmstadtium,10,7,281,,,,,Unknown,34.8,,[Rn] 5f14 6d9 7s1,10,,,,1994,Moderate Reactivity,#FF1493,,,,transition metal
+111,Rg,Roentgenium,11,7,281,,,,,Unknown,28.7,,[Rn] 5f14 6d10 7s1,11,,,,1994,Moderate Reactivity,#FF1493,,,,transition metal
+112,Cn,Copernicium,12,7,285,,,,,Unknown,14,,[Rn] 5f14 6d10 7s2,12,,,,1996,Moderate Reactivity,#FF1493,,,,transition metal
+113,Nh,Nihonium,13,7,286,,,,,Unknown,16,,[Rn] 5f14 6d10 7s2 7p1,3,,,,2015,Moderate Reactivity,#FF1493,,,,metal
+114,Fl,Flerovium,14,7,289,,,,,Unknown,9.928,,[Rn] 5f14 6d10 7s2 7p2,4,,,,1998,Moderate Reactivity,#FF1493,,,,metal
+115,Mc,Moscovium,15,7,288,,,,,Unknown,13.5,,[Rn] 5f14 6d10 7s2 7p3,5,,,,2003,Moderate Reactivity,#FF1493,,,,metal
+116,Lv,Livermorium,16,7,293,,,,,Unknown,12.9,,[Rn] 5f14 6d10 7s2 7p4,6,,,,2000,Moderate Reactivity,#FF1493,,,,metal
+117,Ts,Tennessine,17,7,294,,,,,Unknown,7.2,,[Rn] 5f14 6d10 7s2 7p5,7,,,,2010,Highly Reactive,#FF1493,,,,halogen
+118,Og,Oganesson,18,7,294,,,,,Unknown,7,,[Rn] 5f14 6d10 7s2 7p6,8,,,,2002,Inert,#FF1493,,,,noble gas
